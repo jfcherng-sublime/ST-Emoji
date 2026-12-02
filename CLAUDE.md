@@ -10,7 +10,7 @@ Sublime Text 4 plugin written in Python 3.14. No external runtime dependencies â
 
 ```sh
 uv sync --all-groups          # install dev deps
-make ci-check                 # mypy + ruff lint + ruff format check
+make ci-check                 # ty + ruff lint + ruff format check
 make ci-fix                   # ruff lint --fix + ruff format (in-place)
 make ci-fix-unsafe            # same as ci-fix but with --unsafe-fixes
 ```
@@ -21,7 +21,7 @@ Run `make ci-check` before committing.
 
 - Line length: 120 characters
 - Formatter: ruff (preview mode enabled)
-- Type checking: mypy strict + pyright
+- Type checking: ty + pyright
 - `boot.py` is intentionally exempt from E402 (module-level imports not at top)
 
 ## Testing
